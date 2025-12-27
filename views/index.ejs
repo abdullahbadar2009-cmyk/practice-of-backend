@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="parent">
+        <input type="text" placeholder="Enter smting"><button>Search</button>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="/about">
+                        <%= about %>
+                    </a></li>
+            </ul>
+        </nav>
+
+        <h2>
+            <% skills.forEach(skill=> { %>
+                <li>
+                    <%= skill %>
+                </li>
+                <% }) %>
+        </h2>
+
+        <% if (login) { %>
+            <p>Welcome back bro 😎</p>
+            <button>Logout</button>
+            <% } else { %>
+                <p>Please login 😐</p>
+                <button>Login</button>
+                <% } %>
+
+    </div>
+</body>
+
+</html>
